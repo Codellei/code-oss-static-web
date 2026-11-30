@@ -985,7 +985,7 @@ def check_independent_sbom_policy() -> None:
     require(action_path.is_file(), 'independent SBOM action missing')
     action = action_path.read_text(encoding='utf-8')
     for required in (
-        'anchore/sbom-action@66cbf4bc1f1c0d2edc94016e65bc221b6bb0ad6c',
+        'anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56',
         f'syft-version: v{version}',
         'config: security/syft.yaml',
         'format: cyclonedx-json',
